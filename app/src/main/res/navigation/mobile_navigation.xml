@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.galandec.ui.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_navigation_home_to_navigation_settings"
+            app:destination="@id/alarmControlFragment"
+            app:enterAnim="@anim/nav_default_enter_anim"
+            app:exitAnim="@anim/nav_default_exit_anim"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_sensors"
+        android:name="com.example.galandec.ui.sensors.SensorsFragment"
+        android:label="@string/title_sensors"
+        tools:layout="@layout/fragment_sensors" />
+
+    <fragment
+        android:id="@+id/navigation_equipment"
+        android:name="com.example.galandec.ui.equipment.EquipmentFragment"
+        android:label="@string/title_equipment"
+        tools:layout="@layout/fragment_equipment" />
+
+    <fragment
+        android:id="@+id/navigation_pendant"
+        android:name="com.example.galandec.ui.pendant.PendantFragment"
+        android:label="@string/title_pendant"
+        tools:layout="@layout/fragment_pendant" />
+
+    <fragment
+        android:id="@+id/navigation_lighting"
+        android:name="com.example.galandec.ui.lighting.LightingFragment"
+        android:label="@string/title_lighting"
+        tools:layout="@layout/fragment_lighting" />
+
+    <fragment
+        android:id="@+id/navigation_sensors"
+        android:name="com.example.galandec.ui.sensors.SensorsFragment"
+        android:label="@string/title_sensors"
+        tools:layout="@layout/fragment_sensors" />
+
+    <fragment
+        android:id="@+id/navigation_more"
+        android:name="com.example.galandec.ui.more.MoreFragment"
+        android:label="@string/title_more"
+        tools:layout="@layout/fragment_more" />
+
+    <fragment
+        android:id="@+id/navigation_automation"
+        android:name="com.example.galandec.ui.automation.AutomationFragment"
+        android:label="@string/title_automation"
+        tools:layout="@layout/fragment_automation" />
+
+    <fragment
+        android:id="@+id/navigation_account"
+        android:name="com.example.galandec.ui.account.AccountFragment"
+        android:label="@string/title_account"
+        tools:layout="@layout/fragment_account" />
+
+    <fragment
+        android:id="@+id/navigation_settings"
+        android:name="com.example.galandec.ui.settings.SettingsFragment"
+        android:label="@string/title_settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <fragment
+        android:id="@+id/alarmControlFragment"
+        android:name="com.example.galandec.ui.AlarmControlFragment"
+        android:label="Управление сигнализацией" />
+</navigation>

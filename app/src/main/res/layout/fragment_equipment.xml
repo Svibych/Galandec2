@@ -1,0 +1,504 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    tools:context=".ui.home.HomeFragment">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/nestedScrollView3"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:padding="0dp">
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fitsSystemWindows="true"
+            android:orientation="vertical"
+            tools:layout_editor_absoluteX="0dp">
+
+            <Button
+                android:id="@+id/sensors4"
+                style="@style/Sensors"
+                android:layout_width="0dp"
+                android:layout_height="80dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="-8dp"
+                android:layout_marginEnd="12dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="1.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/Galandec_Logo" />
+
+            <TextView
+                android:id="@+id/temp_sens_in3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:fontFamily="@font/museosanscyrl100"
+                android:text="t на борту"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="18dp"
+                app:layout_constraintBottom_toBottomOf="@+id/sensors4"
+                app:layout_constraintStart_toStartOf="@+id/sensors4" />
+
+            <TextView
+                android:id="@+id/temp_sens_in_value4"
+                android:layout_width="60dp"
+                android:layout_height="20dp"
+                android:layout_marginBottom="16dp"
+                android:clickable="false"
+                android:fontFamily="@font/museosanscyrl500"
+                android:textAlignment="center"
+                android:textAllCaps="true"
+                android:textAppearance="@style/TextAppearance.AppCompat.Large"
+                android:textColor="#FFFFFF"
+                android:textIsSelectable="false"
+                android:textSize="21sp"
+                app:autoSizeTextType="none"
+                app:layout_constraintBottom_toTopOf="@+id/temp_sens_in3"
+                app:layout_constraintEnd_toEndOf="@+id/temp_sens_in3"
+                app:layout_constraintStart_toStartOf="@+id/temp_sens_in3" />
+
+            <TextView
+                android:id="@+id/temp_sens_out4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:fontFamily="@font/museosanscyrl100"
+                android:text="t за бортом"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="18dp"
+                app:layout_constraintBottom_toBottomOf="@+id/sensors4"
+                app:layout_constraintStart_toEndOf="@+id/temp_sens_in3" />
+
+            <TextView
+                android:id="@+id/temp_sens_out_value4"
+                android:layout_width="60dp"
+                android:layout_height="20dp"
+                android:layout_marginBottom="16dp"
+                android:clickable="false"
+                android:fontFamily="@font/museosanscyrl500"
+                android:text="12°C"
+                android:textAlignment="center"
+                android:textAllCaps="true"
+                android:textAppearance="@style/TextAppearance.AppCompat.Large"
+                android:textColor="#FFFFFF"
+                android:textIsSelectable="false"
+                android:textSize="21sp"
+                app:autoSizeTextType="none"
+                app:layout_constraintBottom_toTopOf="@+id/temp_sens_out4"
+                app:layout_constraintEnd_toEndOf="@+id/temp_sens_out4"
+                app:layout_constraintStart_toStartOf="@+id/temp_sens_out4" />
+
+            <TextView
+                android:id="@+id/volt_sens_value4"
+                android:layout_width="60dp"
+                android:layout_height="20dp"
+                android:layout_marginBottom="16dp"
+                android:clickable="false"
+                android:fontFamily="@font/museosanscyrl500"
+                android:textAlignment="center"
+                android:textAllCaps="true"
+                android:textAppearance="@style/TextAppearance.AppCompat.Large"
+                android:textColor="#FFFFFF"
+                android:textIsSelectable="false"
+                android:textSize="21sp"
+                app:autoSizeTextType="none"
+                app:layout_constraintBottom_toTopOf="@+id/volt_sens4"
+                app:layout_constraintEnd_toEndOf="@+id/volt_sens4"
+                app:layout_constraintStart_toStartOf="@+id/volt_sens4" />
+
+            <TextView
+                android:id="@+id/volt_sens4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:fontFamily="@font/museosanscyrl100"
+                android:text="напряжение"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="18dp"
+                app:layout_constraintBottom_toBottomOf="@+id/sensors4"
+                app:layout_constraintStart_toEndOf="@+id/temp_sens_out4" />
+
+            <TextView
+                android:id="@+id/gas_sens4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/museosanscyrl100"
+                android:text="газ"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="18dp"
+                app:layout_constraintBottom_toBottomOf="@+id/sensors4"
+                app:layout_constraintEnd_toEndOf="@+id/sensors4"
+                app:layout_constraintStart_toEndOf="@+id/volt_sens4" />
+
+            <TextView
+                android:id="@+id/gas_sens_value4"
+                android:layout_width="13dp"
+                android:layout_height="20dp"
+                android:layout_marginBottom="16dp"
+                android:clickable="false"
+                android:fontFamily="@font/museosanscyrl500"
+                android:textAllCaps="true"
+                android:textAppearance="@style/TextAppearance.AppCompat.Large"
+                android:textColor="#FFFFFF"
+                android:textIsSelectable="false"
+                android:textSize="21sp"
+                app:autoSizeTextType="none"
+                app:layout_constraintBottom_toTopOf="@+id/gas_sens4"
+                app:layout_constraintEnd_toEndOf="@+id/gas_sens4"
+                app:layout_constraintStart_toStartOf="@+id/gas_sens4" />
+
+            <ImageView
+                android:id="@+id/Galandec_Logo"
+                android:layout_width="291dp"
+                android:layout_height="61dp"
+                android:layout_marginTop="-8dp"
+                android:src="@drawable/galandec"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ToggleButton
+                android:id="@+id/Fan_L"
+                style="@style/GlassButton"
+                android:layout_width="186dp"
+                android:layout_height="200dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="15dp"
+                android:autoText="false"
+                android:checked="false"
+                android:textOff=" "
+                android:textOn=" "
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/sensors4" />
+
+            <ImageView
+                android:id="@+id/Fan_L_Icon"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="8dp"
+                android:src="@drawable/fan"
+                app:layout_constraintStart_toStartOf="@+id/Fan_L"
+                app:layout_constraintTop_toTopOf="@+id/Fan_L" />
+
+            <TextView
+                android:id="@+id/Fan_L_value"
+                android:layout_width="60dp"
+                android:layout_height="20dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="84dp"
+                app:layout_constraintStart_toStartOf="@+id/Fan_L"
+                app:layout_constraintTop_toTopOf="@+id/Fan_L" />
+
+            <TextView
+                android:id="@+id/Fan_L_text"
+                android:layout_width="145dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="123dp"
+                android:fontFamily="@font/museosanscyrl500"
+                android:text="Левый вентилятор"
+                android:textAllCaps="true"
+                android:textColor="#FFFFFF"
+                android:textSize="21dp"
+                app:layout_constraintStart_toStartOf="@+id/Fan_L"
+                app:layout_constraintTop_toTopOf="@+id/Fan_L" />
+
+            <ToggleButton
+                android:id="@+id/Fan_R"
+                style="@style/GlassButton"
+                android:layout_width="186dp"
+                android:layout_height="200dp"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginEnd="12dp"
+                android:textOff=" "
+                android:textOn=" "
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/Fan_L"
+                app:layout_constraintTop_toBottomOf="@+id/sensors4" />
+
+            <ImageView
+                android:id="@+id/Fan_R_Icon"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="8dp"
+                android:src="@drawable/fan"
+                app:layout_constraintStart_toStartOf="@+id/Fan_R"
+                app:layout_constraintTop_toTopOf="@+id/Fan_R" />
+
+            <TextView
+                android:id="@+id/Fan_R_value"
+                android:layout_width="60dp"
+                android:layout_height="20dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="84dp"
+                app:layout_constraintStart_toStartOf="@+id/Fan_R"
+                app:layout_constraintTop_toTopOf="@+id/Fan_R" />
+
+            <TextView
+                android:id="@+id/Fan_R_text"
+                android:layout_width="145dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="123dp"
+                android:fontFamily="@font/museosanscyrl500"
+                android:text="Правый вентилятор"
+                android:textAllCaps="true"
+                android:textColor="#FFFFFF"
+                android:textSize="21dp"
+                app:layout_constraintStart_toStartOf="@+id/Fan_R"
+                app:layout_constraintTop_toTopOf="@+id/Fan_R" />
+
+            <ToggleButton
+                android:id="@+id/Heater"
+                style="@style/GlassButton"
+                android:layout_width="186dp"
+                android:layout_height="200dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="15dp"
+                android:textOff=" "
+                android:textOn=" "
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/Fan_L" />
+
+            <ImageView
+                android:id="@+id/Heater_Icon"
+                android:layout_width="31dp"
+                android:layout_height="34dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="8dp"
+                android:src="@drawable/heater"
+                app:layout_constraintStart_toStartOf="@+id/Heater"
+                app:layout_constraintTop_toTopOf="@+id/Heater" />
+
+            <TextView
+                android:id="@+id/Heater_value"
+                android:layout_width="60dp"
+                android:layout_height="20dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="84dp"
+                app:layout_constraintStart_toStartOf="@+id/Heater"
+                app:layout_constraintTop_toTopOf="@+id/Heater" />
+
+            <TextView
+                android:id="@+id/Heater_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="123dp"
+                android:fontFamily="@font/museosanscyrl500"
+                android:text="Отопитель"
+                android:textAllCaps="true"
+                android:textColor="#FFFFFF"
+                android:textSize="21dp"
+                app:layout_constraintStart_toStartOf="@+id/Heater"
+                app:layout_constraintTop_toTopOf="@+id/Heater" />
+
+            <ToggleButton
+                android:id="@+id/Ventilation"
+                style="@style/GlassButton"
+                android:layout_width="186dp"
+                android:layout_height="200dp"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginEnd="12dp"
+                android:textOff=" "
+                android:textOn=" "
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/Heater"
+                app:layout_constraintTop_toBottomOf="@+id/Fan_R" />
+
+            <ImageView
+                android:id="@+id/Ventilation_Icon"
+                android:layout_width="54dp"
+                android:layout_height="39dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="4dp"
+                android:src="@drawable/ventilation"
+                app:layout_constraintStart_toStartOf="@+id/Ventilation"
+                app:layout_constraintTop_toTopOf="@+id/Ventilation" />
+
+            <TextView
+                android:id="@+id/Ventilation_value"
+                android:layout_width="60dp"
+                android:layout_height="20dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="84dp"
+                app:layout_constraintStart_toStartOf="@+id/Ventilation"
+                app:layout_constraintTop_toTopOf="@+id/Ventilation" />
+
+            <TextView
+                android:id="@+id/Ventilation_text"
+                android:layout_width="139dp"
+                android:layout_height="51dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="123dp"
+                android:fontFamily="@font/museosanscyrl500"
+                android:text="Приточная вентиляция"
+                android:textAllCaps="true"
+                android:textColor="#FFFFFF"
+                android:textSize="21dp"
+                app:layout_constraintStart_toStartOf="@+id/Ventilation"
+                app:layout_constraintTop_toTopOf="@+id/Ventilation" />
+
+            <ToggleButton
+                android:id="@+id/Pump"
+                style="@style/GlassButton"
+                android:layout_width="186dp"
+                android:layout_height="200dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="15dp"
+                android:textOff=" "
+                android:textOn=" "
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/Heater" />
+
+            <ImageView
+                android:id="@+id/Pump_Icon"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="-7dp"
+                android:src="@drawable/pump"
+                app:layout_constraintStart_toStartOf="@+id/Pump"
+                app:layout_constraintTop_toTopOf="@+id/Pump" />
+
+            <TextView
+                android:id="@+id/Pump_value"
+                android:layout_width="60dp"
+                android:layout_height="20dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="84dp"
+                app:layout_constraintStart_toStartOf="@+id/Pump"
+                app:layout_constraintTop_toTopOf="@+id/Pump" />
+
+            <TextView
+                android:id="@+id/Pump_text"
+                android:layout_width="121dp"
+                android:layout_height="54dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="123dp"
+                android:fontFamily="@font/museosanscyrl500"
+                android:text="Водяной насос"
+                android:textAllCaps="true"
+                android:textColor="#FFFFFF"
+                android:textSize="21dp"
+                app:layout_constraintStart_toStartOf="@+id/Pump"
+                app:layout_constraintTop_toTopOf="@+id/Pump" />
+
+            <ToggleButton
+                android:id="@+id/Compressor"
+                style="@style/GlassButton"
+                android:layout_width="186dp"
+                android:layout_height="200dp"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginEnd="12dp"
+                android:textOff=" "
+                android:textOn=" "
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/Pump"
+                app:layout_constraintTop_toBottomOf="@+id/Ventilation" />
+
+            <ImageView
+                android:id="@+id/Compressor_Icon"
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="8dp"
+                android:rotationY="-180"
+                android:src="@drawable/compressor"
+                app:layout_constraintStart_toStartOf="@+id/Compressor"
+                app:layout_constraintTop_toTopOf="@+id/Compressor" />
+
+            <TextView
+                android:id="@+id/Compressor_value"
+                android:layout_width="60dp"
+                android:layout_height="20dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="84dp"
+                app:layout_constraintStart_toStartOf="@+id/Compressor"
+                app:layout_constraintTop_toTopOf="@+id/Compressor" />
+
+            <TextView
+                android:id="@+id/Compressor_text"
+                android:layout_width="132dp"
+                android:layout_height="26dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="123dp"
+                android:fontFamily="@font/museosanscyrl500"
+                android:text="Компрессор"
+                android:textAllCaps="true"
+                android:textColor="#FFFFFF"
+                android:textSize="21dp"
+                app:layout_constraintStart_toStartOf="@+id/Compressor"
+                app:layout_constraintTop_toTopOf="@+id/Compressor" />
+
+            <ToggleButton
+                android:id="@+id/Bed"
+                style="@style/GlassButton"
+                android:layout_width="0dp"
+                android:layout_height="200dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginEnd="12dp"
+                android:layout_marginBottom="12dp"
+                android:textOff=" "
+                android:textOn=" "
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/Compressor" />
+
+            <ImageView
+                android:id="@+id/Bed_Icon"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="8dp"
+                android:src="@drawable/bed"
+                app:layout_constraintStart_toStartOf="@+id/Bed"
+                app:layout_constraintTop_toTopOf="@+id/Bed" />
+
+            <TextView
+                android:id="@+id/Bed_value"
+                android:layout_width="60dp"
+                android:layout_height="20dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="84dp"
+                app:layout_constraintStart_toStartOf="@+id/Bed"
+                app:layout_constraintTop_toTopOf="@+id/Bed" />
+
+            <TextView
+                android:id="@+id/Bed_text"
+                android:layout_width="226dp"
+                android:layout_height="47dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="123dp"
+                android:fontFamily="@font/museosanscyrl500"
+                android:text="трансформация спальной зоны"
+                android:textAllCaps="true"
+                android:textColor="#FFFFFF"
+                android:textSize="21dp"
+                app:layout_constraintStart_toStartOf="@+id/Bed"
+                app:layout_constraintTop_toTopOf="@+id/Bed" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

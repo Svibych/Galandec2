@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true" android:drawable="@android:color/transparent" /> <!-- Прозрачный фон для выбранного элемента -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#4D313131"
+                android:endColor="#4C717171"
+                android:angle="90" /> <!-- Угол градиента (90 градусов — вертикальный градиент) -->
+        </shape>
+    </item> <!-- Градиентный фон для остальных элементов -->
+</selector>

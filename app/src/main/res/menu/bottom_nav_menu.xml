@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/ic_home_24dp"
+        android:title="@string/title_home" />
+
+    <item
+        android:id="@+id/navigation_lighting"
+        android:icon="@drawable/ic_lighting_24dp"
+        android:title="@string/title_lighting" />
+
+    <item
+        android:id="@+id/navigation_equipment"
+        android:icon="@drawable/ic_technic_24dp"
+        android:title="@string/title_equipment" />
+
+    <item
+        android:id="@+id/navigation_pendant"
+        android:icon="@drawable/ic_pendant_24dp"
+        android:title="@string/title_pendant" />
+
+    <item
+        android:id="@+id/navigation_sensors"
+        android:icon="@drawable/ic_sensors_24dp"
+        android:title="@string/title_sensors" />
+
+</menu>

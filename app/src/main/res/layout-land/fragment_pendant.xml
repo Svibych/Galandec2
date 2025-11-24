@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:context=".ui.home.PendantFragment"
+        android:background="@drawable/background">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="291dp"
+            android:layout_height="61dp"
+            android:layout_marginTop="-8dp"
+            android:src="@drawable/galandec"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <Button
+            android:id="@+id/Sensors"
+            style="@style/GlassButton"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="-8dp"
+            android:layout_marginEnd="12dp"
+            android:text="ТУТ БУДУТ ДАТЧИКИ"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageView" />
+
+        <Button
+            android:id="@+id/Pendant_Up_L"
+            style="@style/GlassButton"
+            android:layout_width="578dp"
+            android:layout_height="225dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="15dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/Sensors" />
+
+        <ImageView
+            android:id="@+id/Pendant_Up_L_Icon"
+            android:layout_width="55dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="4dp"
+            android:layout_marginTop="4dp"
+            android:rotationY="180"
+            android:src="@drawable/pendant_up"
+            app:layout_constraintStart_toStartOf="@+id/Pendant_Up_L"
+            app:layout_constraintTop_toTopOf="@+id/Pendant_Up_L" />
+
+        <TextView
+            android:id="@+id/Pendant_Up_L_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="84dp"
+            android:fontFamily="@font/museosanscyrl100"
+            android:text="вверх"
+            android:textAllCaps="true"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            app:layout_constraintStart_toStartOf="@+id/Pendant_Up_L"
+            app:layout_constraintTop_toTopOf="@+id/Pendant_Up_L" />
+
+        <TextView
+            android:id="@+id/Pendant_Up_L_Text"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="130dp"
+            android:fontFamily="@font/museosanscyrl500"
+            android:text="левая сторона"
+            android:textAllCaps="true"
+            android:textColor="#FFFFFF"
+            android:textSize="34sp"
+            app:layout_constraintStart_toStartOf="@+id/Pendant_Up_L"
+            app:layout_constraintTop_toTopOf="@+id/Pendant_Up_L" />
+
+        <Button
+            android:id="@+id/Pendant_Up_R"
+            style="@style/GlassButton"
+            android:layout_width="578dp"
+            android:layout_height="225dp"
+            android:layout_marginStart="15dp"
+            android:layout_marginTop="15dp"
+            android:layout_marginEnd="12dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/Pendant_Up_L"
+            app:layout_constraintTop_toBottomOf="@+id/Sensors" />
+
+        <TextView
+            android:id="@+id/pendant_Up_R_Text"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="130dp"
+            android:fontFamily="@font/museosanscyrl500"
+            android:text="правая сторона"
+            android:textAllCaps="true"
+            android:textColor="#FFFFFF"
+            android:textSize="34sp"
+            app:layout_constraintStart_toStartOf="@+id/Pendant_Up_R"
+            app:layout_constraintTop_toTopOf="@+id/Pendant_Up_R" />
+
+        <ImageView
+            android:id="@+id/Pendant_Up_R_Icon"
+            android:layout_width="55dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="4dp"
+            android:layout_marginTop="4dp"
+            android:src="@drawable/pendant_up"
+            app:layout_constraintStart_toStartOf="@+id/Pendant_Up_R"
+            app:layout_constraintTop_toTopOf="@+id/Pendant_Up_R" />
+
+        <TextView
+            android:id="@+id/pendant_Up_R_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="84dp"
+            android:fontFamily="@font/museosanscyrl100"
+            android:text="вверх"
+            android:textAllCaps="true"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            app:layout_constraintStart_toStartOf="@+id/Pendant_Up_R"
+            app:layout_constraintTop_toTopOf="@+id/Pendant_Up_R" />
+
+        <Button
+            android:id="@+id/pendant_Down_L"
+            style="@style/GlassButton"
+            android:layout_width="578dp"
+            android:layout_height="225dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="15dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/Pendant_Up_L" />
+
+        <ImageView
+            android:id="@+id/pendant_Down_L_Icon"
+            android:layout_width="55dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="4dp"
+            android:rotationY="180"
+            android:src="@drawable/pendant_down"
+            app:layout_constraintStart_toStartOf="@+id/pendant_Down_L"
+            app:layout_constraintTop_toTopOf="@+id/pendant_Down_L" />
+
+        <TextView
+            android:id="@+id/pendant_Down_L_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="84dp"
+            android:fontFamily="@font/museosanscyrl100"
+            android:text="вниз"
+            android:textAllCaps="true"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            app:layout_constraintStart_toStartOf="@+id/pendant_Down_L"
+            app:layout_constraintTop_toTopOf="@+id/pendant_Down_L" />
+
+        <TextView
+            android:id="@+id/pendant_Down_L_Text"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="130dp"
+            android:fontFamily="@font/museosanscyrl500"
+            android:text="левая сторона"
+            android:textAllCaps="true"
+            android:textColor="#FFFFFF"
+            android:textSize="34sp"
+            app:layout_constraintStart_toStartOf="@+id/pendant_Down_L"
+            app:layout_constraintTop_toTopOf="@+id/pendant_Down_L" />
+
+        <Button
+            android:id="@+id/pendant_Down_R"
+            style="@style/GlassButton"
+            android:layout_width="578dp"
+            android:layout_height="225dp"
+            android:layout_marginStart="15dp"
+            android:layout_marginTop="15dp"
+            android:layout_marginEnd="12dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/pendant_Down_L"
+            app:layout_constraintTop_toBottomOf="@+id/Pendant_Up_R" />
+
+        <ImageView
+            android:id="@+id/pendant_Down_R_Icon"
+            android:layout_width="55dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="4dp"
+            android:src="@drawable/pendant_down"
+            app:layout_constraintStart_toStartOf="@+id/pendant_Down_R"
+            app:layout_constraintTop_toTopOf="@+id/pendant_Down_R" />
+
+        <TextView
+            android:id="@+id/pendant_Down_R_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="84dp"
+            android:fontFamily="@font/museosanscyrl100"
+            android:text="вниз"
+            android:textAllCaps="true"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            app:layout_constraintStart_toStartOf="@+id/pendant_Down_R"
+            app:layout_constraintTop_toTopOf="@+id/pendant_Down_R" />
+
+        <TextView
+            android:id="@+id/pendant_Down_R_Text"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="130dp"
+            android:fontFamily="@font/museosanscyrl500"
+            android:text="правая сторона"
+            android:textAllCaps="true"
+            android:textColor="#FFFFFF"
+            android:textSize="34sp"
+            app:layout_constraintStart_toStartOf="@+id/pendant_Down_R"
+            app:layout_constraintTop_toTopOf="@+id/pendant_Down_R" />
+
+        <WebView
+            android:id="@+id/filamentSurface"
+            android:layout_width="600dp"
+            android:layout_height="600dp"
+            android:layout_marginTop="15dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/pendant_Down_R" />
+
+        <ToggleButton
+            android:id="@+id/Gorizont"
+            style="@style/GlassButton"
+            android:layout_width="0dp"
+            android:layout_height="360dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="15dp"
+            android:layout_marginEnd="12dp"
+            android:textOff=" "
+            android:textOn=" "
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/filamentSurface" />
+
+        <TextView
+            android:id="@+id/Gorizont_Text"
+            android:layout_width="550dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="223dp"
+            android:fontFamily="@font/museosanscyrl500"
+            android:text="АВТОМАТИЧЕСКОЕ ВЫРАВНИВАНИЕ ПО ГОРИЗОНТУ"
+            android:textAllCaps="true"
+            android:textColor="#FFFFFF"
+            android:textSize="34sp"
+            app:layout_constraintStart_toStartOf="@+id/Gorizont"
+            app:layout_constraintTop_toTopOf="@+id/Gorizont" />
+
+        <ImageView
+            android:id="@+id/Gorizont_icon"
+            android:layout_width="80dp"
+            android:layout_height="70dp"
+            android:layout_marginStart="6dp"
+            android:src="@drawable/gorizont"
+            app:layout_constraintStart_toStartOf="@+id/Gorizont"
+            app:layout_constraintTop_toTopOf="@+id/Gorizont" />
+
+        <TextView
+            android:id="@+id/Gorizont_text"
+            android:layout_width="40dp"
+            android:layout_height="20dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="184dp"
+            android:fontFamily="@font/museosanscyrl100"
+            android:textAllCaps="true"
+            android:textColor="#FFFFFF"
+            android:textSize="18dp"
+            app:layout_constraintStart_toStartOf="@+id/Gorizont"
+            app:layout_constraintTop_toTopOf="@+id/Gorizont" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

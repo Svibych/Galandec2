@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Состояние, когда кнопка нажата (checked=true) -->
+    <item android:state_checked="true">
+        <shape>
+            <gradient
+                android:startColor="#4DFFFFFF"
+                android:endColor="#4CFFFFFF"
+                android:angle="90" />
+            <corners android:radius="30px" /> <!-- Те же скругленные углы -->
+        </shape>
+    </item>
+    <!-- Обычное состояние (checked=false) -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#4D313131"
+                android:endColor="#4C717171"
+                android:angle="90" />
+            <corners android:radius="30px" /> <!-- Исправлено с px на dp -->
+        </shape>
+    </item>
+</selector>

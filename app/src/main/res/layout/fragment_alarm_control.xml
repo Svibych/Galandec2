@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#C30B0A0A"
+    android:padding="24dp">
+
+    <!-- WebView с настройками для заполнения пространства -->
+    <WebView
+        android:id="@+id/cameraWebView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="8dp"
+        android:scrollbars="none"
+        app:layout_constraintBottom_toTopOf="@+id/lockControlButton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/lockControlButton"
+        style="@style/GlassButton"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_marginBottom="8dp"
+        android:fontFamily="@font/museosanscyrl500"
+        android:text="Блокировка замков"
+        android:textSize="21sp"
+        app:layout_constraintBottom_toTopOf="@+id/doorUpButton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cameraWebView" />
+
+    <Button
+        android:id="@+id/doorUpButton"
+        style="@style/GlassButton"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_marginBottom="8dp"
+        android:fontFamily="@font/museosanscyrl500"
+        android:text="Задняя дверь вверх"
+        android:textSize="21sp"
+        app:layout_constraintBottom_toTopOf="@+id/doorDownButton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lockControlButton" />
+
+    <Button
+        android:id="@+id/doorDownButton"
+        style="@style/GlassButton"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_marginBottom="8dp"
+        android:fontFamily="@font/museosanscyrl500"
+        android:text="Задняя дверь вниз"
+        android:textSize="21sp"
+        app:layout_constraintBottom_toTopOf="@+id/powerButton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/doorUpButton" />
+
+    <Button
+        android:id="@+id/powerButton"
+        style="@style/GlassButton"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_marginBottom="70dp"
+        android:backgroundTint="#4DFF0000"
+        android:fontFamily="@font/museosanscyrl500"
+        android:text="Масса"
+        android:textSize="21sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

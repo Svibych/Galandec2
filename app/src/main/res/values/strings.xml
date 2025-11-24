@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Galandec</string>
+    <string name="title_home">Дом</string>
+    <string name="title_sensors">Датчики</string>
+    <string name="title_equipment">Техника</string>
+    <string name="title_pendant">Пневма</string>
+    <string name="title_lighting">Свет</string>
+    <string name="title_automation">Автоматизация</string>
+    <string name="title_account">Аккаунт</string>
+    <string name="title_settings">Настройки</string>
+    <string name="title_more">Еще</string>
+</resources>

@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.lighting.LightingFragment"
+    android:background="@drawable/background">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/nestedScrollView3"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:padding="0dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fitsSystemWindows="true"
+            android:orientation="vertical"
+            tools:layout_editor_absoluteX="0dp">
+
+    <Button
+        android:id="@+id/sensors"
+        style="@style/Sensors"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="-8dp"
+        android:layout_marginEnd="12dp"
+        android:text="Тут будут датчики"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/galandec_Logo" />
+
+    <ImageView
+        android:id="@+id/galandec_Logo"
+        android:layout_width="291dp"
+        android:layout_height="61dp"
+        android:layout_marginTop="-8dp"
+        android:src="@drawable/galandec"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/Salon_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="15dp"
+        android:fontFamily="@font/museosanscyrl500"
+        android:text="Салон "
+        android:textAllCaps="true"
+        android:textColor="#FFFFFF"
+        android:textSize="21dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/sensors" />
+
+    <ToggleButton
+        android:id="@+id/atmospheric_button"
+        style="@style/GlassButton"
+        android:layout_width="0dp"
+        android:layout_height="200dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginEnd="12dp"
+        android:textOff=" "
+        android:textOn=" "
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Salon_text" />
+
+    <ImageView
+        android:id="@+id/athmospheric_icon"
+        android:layout_width="38dp"
+        android:layout_height="37dp"
+        android:layout_marginStart="3dp"
+        android:layout_marginTop="2dp"
+        android:src="@drawable/atmospheric"
+        app:layout_constraintStart_toStartOf="@+id/atmospheric_button"
+        app:layout_constraintTop_toTopOf="@+id/atmospheric_button" />
+
+    <TextView
+        android:id="@+id/athmospheric_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:clickable="false"
+        android:fontFamily="@font/museosanscyrl500"
+        android:text="АТМОСФЕРНАЯ ПОДСВЕТКА"
+        android:textAllCaps="true"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        android:textColor="#FFFFFF"
+        android:textIsSelectable="false"
+        android:textSize="21sp"
+        app:autoSizeTextType="none"
+        app:layout_constraintBottom_toBottomOf="@+id/atmospheric_button"
+        app:layout_constraintStart_toStartOf="@+id/atmospheric_button"
+        app:layout_constraintTop_toTopOf="@+id/atmospheric_button" />
+
+    <TextView
+        android:id="@+id/street_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="15dp"
+        android:fontFamily="@font/museosanscyrl500"
+        android:text="Улица "
+        android:textAllCaps="true"
+        android:textColor="#FFFFFF"
+        android:textSize="21dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/atmospheric_button" />
+
+    <ToggleButton
+        android:id="@+id/left_light"
+        style="@style/GlassButton"
+        android:layout_width="186dp"
+        android:layout_height="200dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="15dp"
+        android:autoText="false"
+        android:checked="false"
+        android:textOff=" "
+        android:textOn=" "
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/street_text" />
+
+    <ImageView
+        android:id="@+id/left_light_icon"
+        android:layout_width="38dp"
+        android:layout_height="38dp"
+        android:layout_marginStart="3dp"
+        android:layout_marginTop="2dp"
+        android:src="@drawable/flashlight"
+        app:layout_constraintStart_toStartOf="@+id/left_light"
+        app:layout_constraintTop_toTopOf="@+id/left_light" />
+
+    <TextView
+        android:id="@+id/left_light_text"
+        android:layout_width="162dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="123dp"
+        android:clickable="false"
+        android:fontFamily="@font/museosanscyrl500"
+        android:text="ЛЕВЫЙ ФОНАРЬ"
+        android:textAllCaps="true"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        android:textColor="#FFFFFF"
+        android:textIsSelectable="false"
+        android:textSize="21sp"
+        app:autoSizeTextType="none"
+        app:layout_constraintStart_toStartOf="@+id/left_light"
+        app:layout_constraintTop_toTopOf="@+id/left_light" />
+
+    <ToggleButton
+        android:id="@+id/right_light"
+        style="@style/GlassButton"
+        android:layout_width="186dp"
+        android:layout_height="200dp"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginEnd="12dp"
+        android:autoText="false"
+        android:checked="false"
+        android:textOff=" "
+        android:textOn=" "
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/left_light"
+        app:layout_constraintTop_toBottomOf="@+id/street_text" />
+
+    <ImageView
+        android:id="@+id/right_light_icon"
+        android:layout_width="38dp"
+        android:layout_height="38dp"
+        android:layout_marginStart="3dp"
+        android:layout_marginTop="2dp"
+        android:src="@drawable/flashlight"
+        app:layout_constraintStart_toStartOf="@+id/right_light"
+        app:layout_constraintTop_toTopOf="@+id/right_light" />
+
+    <TextView
+        android:id="@+id/right_light_text"
+        android:layout_width="162dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="123dp"
+        android:clickable="false"
+        android:fontFamily="@font/museosanscyrl500"
+        android:text="ПРАВЫЙ ФОНАРЬ"
+        android:textAllCaps="true"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        android:textColor="#FFFFFF"
+        android:textIsSelectable="false"
+        android:textSize="21sp"
+        app:autoSizeTextType="none"
+        app:layout_constraintStart_toStartOf="@+id/right_light"
+        app:layout_constraintTop_toTopOf="@+id/right_light" />
+
+    <ToggleButton
+        android:id="@+id/searchlight"
+        style="@style/GlassButton"
+        android:layout_width="186dp"
+        android:layout_height="200dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="15dp"
+        android:autoText="false"
+        android:checked="false"
+        android:textOff=" "
+        android:textOn=" "
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/left_light" />
+
+    <TextView
+        android:id="@+id/searchlight_text"
+        android:layout_width="144dp"
+        android:layout_height="27dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="123dp"
+        android:clickable="false"
+        android:fontFamily="@font/museosanscyrl500"
+        android:text="ПРОЖЕКТОР"
+        android:textAllCaps="true"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        android:textColor="#FFFFFF"
+        android:textIsSelectable="false"
+        android:textSize="21sp"
+        app:autoSizeTextType="none"
+        app:layout_constraintStart_toStartOf="@+id/searchlight"
+        app:layout_constraintTop_toTopOf="@+id/searchlight" />
+
+    <ToggleButton
+        android:id="@+id/marquise"
+        style="@style/GlassButton"
+        android:layout_width="186dp"
+        android:layout_height="200dp"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginEnd="12dp"
+        android:autoText="false"
+        android:checked="false"
+        android:textOff=" "
+        android:textOn=" "
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/searchlight"
+        app:layout_constraintTop_toBottomOf="@+id/right_light" />
+
+    <TextView
+        android:id="@+id/marquise_text"
+        android:layout_width="107dp"
+        android:layout_height="26dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="123dp"
+        android:clickable="false"
+        android:fontFamily="@font/museosanscyrl500"
+        android:text="МАРКИЗА"
+        android:textAllCaps="true"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        android:textColor="#FFFFFF"
+        android:textIsSelectable="false"
+        android:textSize="21sp"
+        app:autoSizeTextType="none"
+        app:layout_constraintStart_toStartOf="@+id/marquise"
+        app:layout_constraintTop_toTopOf="@+id/marquise" />
+
+    <TextView
+        android:id="@+id/kitchen_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="15dp"
+        android:fontFamily="@font/museosanscyrl500"
+        android:text="КУХНЯ"
+        android:textAllCaps="true"
+        android:textColor="#FFFFFF"
+        android:textSize="21dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/searchlight" />
+
+            <ToggleButton
+                android:id="@+id/working_area"
+                style="@style/GlassButton"
+                android:layout_width="186dp"
+                android:layout_height="200dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginBottom="12dp"
+                android:autoText="false"
+                android:checked="false"
+                android:textOff=" "
+                android:textOn=" "
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/kitchen_text" />
+
+    <TextView
+        android:id="@+id/working_area_text"
+        android:layout_width="138dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="123dp"
+        android:clickable="false"
+        android:fontFamily="@font/museosanscyrl500"
+        android:text="РАБОЧАЯ ЗОНА"
+        android:textAllCaps="true"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        android:textColor="#FFFFFF"
+        android:textIsSelectable="false"
+        android:textSize="21sp"
+        app:autoSizeTextType="none"
+        app:layout_constraintStart_toStartOf="@+id/working_area"
+        app:layout_constraintTop_toTopOf="@+id/working_area" />
+
+            <ToggleButton
+                android:id="@+id/upper_illumimation"
+                style="@style/GlassButton"
+                android:layout_width="186dp"
+                android:layout_height="200dp"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginEnd="12dp"
+                android:layout_marginBottom="12dp"
+                android:autoText="false"
+                android:checked="false"
+                android:textOff=" "
+                android:textOn=" "
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="1.0"
+                app:layout_constraintStart_toEndOf="@+id/working_area"
+                app:layout_constraintTop_toBottomOf="@+id/kitchen_text" />
+
+    <TextView
+        android:id="@+id/upper_illumimation_text"
+        android:layout_width="162dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="123dp"
+        android:clickable="false"
+        android:fontFamily="@font/museosanscyrl500"
+        android:text="ВЕРХНЯЯ ПОДСВЕТКА"
+        android:textAllCaps="true"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        android:textColor="#FFFFFF"
+        android:textIsSelectable="false"
+        android:textSize="21sp"
+        app:autoSizeTextType="none"
+        app:layout_constraintStart_toStartOf="@+id/upper_illumimation"
+        app:layout_constraintTop_toTopOf="@+id/upper_illumimation" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
+
